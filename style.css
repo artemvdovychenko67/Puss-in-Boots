@@ -1,0 +1,64 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+  font-family: sans-serif;
+  background-color: #FCDD44;
+
+}
+
+/*Зроби цей сайт красивим 😉*/
+
+img{
+    height: 300px;
+    border-radius: 10px;
+}
+
+header{
+    background-color: #F8AB20;
+    padding: 20px;
+}
+
+h1{
+    text-align: center;
+    margin-bottom: 10px;
+}
+nav{
+    text-align: center;
+}
+a{
+    margin: 10px;
+    color: #5F1705;
+}
+
+
+main{
+    padding: 40px;
+}
+
+h2{
+    margin-bottom: 10px;
+    background-color: #FAC432;
+    padding: 10px;
+}
+p{
+    margin: 16px 0;
+    font-size: 18px;
+}
+li{
+    font-size: 18px;
+}
+ul{
+    margin-bottom: 10px;
+}
+
+
+
+
+footer{
+    background-color: #F8AB20;
+    padding: 20px;
+    text-align: center;
+}
